@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="山、行かない？⛰️">
+<meta property="og:description" content="8/8〜8/11で山登り企画中！都合いい日を教えてください">
+<title>山、行かない？⛰️</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #1a1a2e;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px 40px;
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  }
+
+  #card {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+
+  .hero {
+    background: linear-gradient(145deg, #1B3A6B 0%, #2D6A4F 100%);
+    padding: 32px 24px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-circle1 {
+    position: absolute; top: -40px; right: -40px;
+    width: 140px; height: 140px; border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .hero-circle2 {
+    position: absolute; bottom: -20px; left: -20px;
+    width: 100px; height: 100px; border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .hero-eyebrow {
+    font-size: 11px; color: rgba(255,255,255,0.6);
+    letter-spacing: 3px; margin-bottom: 10px; position: relative;
+  }
+  .hero h1 {
+    color: #fff; font-size: 30px; font-weight: 900; line-height: 1.15; position: relative;
+  }
+  .hero p {
+    margin-top: 10px; color: rgba(255,255,255,0.75);
+    font-size: 14px; line-height: 1.6; position: relative;
+  }
+
+  .date-strip {
+    background: #F0F9F4;
+    border-bottom: 1px solid #E0EDE6;
+    padding: 14px 24px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .date-icon { font-size: 20px; }
+  .date-label { font-size: 13px; font-weight: 800; color: #1B3A6B; }
+  .date-value { font-size: 15px; font-weight: 700; color: #2D6A4F; letter-spacing: 0.5px; }
+  .date-note { margin-left: auto; font-size: 11px; color: #888; text-align: right; line-height: 1.5; }
+
+  .plans { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; }
+  .plans-eyebrow { font-size: 11px; color: #999; letter-spacing: 2px; font-weight: 700; }
+
+  .plan { border-radius: 16px; overflow: hidden; }
+  .plan-a { border: 2px solid #1B3A6B; }
+  .plan-b { border: 2px solid #2D6A4F; }
+  .plan-c { border: 2px solid #B45309; }
+
+  .plan-header { padding: 8px 16px; display: flex; align-items: center; gap: 8px; }
+  .plan-a .plan-header { background: #1B3A6B; }
+  .plan-b .plan-header { background: #2D6A4F; }
+  .plan-c .plan-header { background: #B45309; }
+
+  .plan-label { color: white; font-weight: 800; font-size: 12px; letter-spacing: 1px; }
+  .plan-sub { color: rgba(255,255,255,0.6); font-size: 11px; }
+
+  .plan-body { padding: 14px 16px; }
+  .plan-title-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .plan-icon { font-size: 22px; }
+  .plan-name { font-weight: 800; font-size: 16px; }
+  .plan-a .plan-name { color: #1B3A6B; }
+  .plan-b .plan-name { color: #2D6A4F; }
+  .plan-c .plan-name { color: #B45309; }
+  .plan-meta { font-size: 11px; color: #888; }
+  .plan-desc { font-size: 12px; color: #555; line-height: 1.7; }
+  .plan-desc strong { font-weight: 700; }
+  .plan-a .plan-desc strong { color: #1B3A6B; }
+  .plan-b .plan-desc strong { color: #2D6A4F; }
+
+  .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { border-radius: 6px; font-size: 10px; padding: 3px 8px; font-weight: 700; }
+  .plan-a .tag { background: #EEF2FF; color: #1B3A6B; }
+  .plan-b .tag { background: #F0FDF4; color: #2D6A4F; }
+  .plan-c .tag { background: #FFF7ED; color: #B45309; }
+
+  .cta {
+    margin: 0 24px 24px;
+    background: linear-gradient(135deg, #1B3A6B, #2D6A4F);
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    transition: opacity 0.15s;
+  }
+  .cta:active { opacity: 0.85; }
+  .cta-title { color: white; font-weight: 800; font-size: 15px; margin-bottom: 4px; }
+  .cta-sub { color: rgba(255,255,255,0.7); font-size: 12px; }
+</style>
+</head>
+<body>
+
+<div id="card">
+  <div class="hero">
+    <div class="hero-circle1"></div>
+    <div class="hero-circle2"></div>
+    <div class="hero-eyebrow">SUMMER 2026</div>
+    <h1>山、行かない？⛰️</h1>
+    <p>8月上旬で日程調整中！<br>都合いい日を教えてください</p>
+  </div>
+
+  <div class="date-strip">
+    <span class="date-icon">📅</span>
+    <div>
+      <div class="date-label">候補日程</div>
+      <div class="date-value">8/8（金）〜 8/11（月）</div>
+    </div>
+    <div class="date-note">この中で<br>調整します</div>
+  </div>
+
+  <div class="plans">
+    <div class="plans-eyebrow">PLAN CANDIDATES</div>
+
+    <div class="plan plan-a">
+      <div class="plan-header">
+        <span class="plan-label">PLAN A</span>
+        <span class="plan-sub">1泊2日（前日ホテル泊）</span>
+      </div>
+      <div class="plan-body">
+        <div class="plan-title-row">
+          <span class="plan-icon">🏔️</span>
+          <div>
+            <div class="plan-name">木曽駒ヶ岳</div>
+            <div class="plan-meta">中央アルプス・長野　2,956m</div>
+          </div>
+        </div>
+        <div class="plan-desc">
+          混雑対策で<strong>前日に麓のホテルに泊まり</strong>、当日早朝からロープウェイへ。千畳敷カールは夏でも涼しい🌿
+        </div>
+        <div class="tags">
+          <span class="tag">初心者OK</span>
+          <span class="tag">前日ホテル泊</span>
+          <span class="tag">涼しい</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="plan plan-b">
+      <div class="plan-header">
+        <span class="plan-label">PLAN B</span>
+        <span class="plan-sub">1泊2日（山の中に泊まる！）</span>
+      </div>
+      <div class="plan-body">
+        <div class="plan-title-row">
+          <span class="plan-icon">♨️</span>
+          <div>
+            <div class="plan-name">茶臼岳（那須）</div>
+            <div class="plan-meta">栃木・那須　1,915m</div>
+          </div>
+        </div>
+        <div class="plan-desc">
+          <strong>山の中にある秘湯の山小屋</strong>に宿泊🏕️ 登山しながら温泉に入れる、ちょっと特別な体験♨️
+        </div>
+        <div class="tags">
+          <span class="tag">山中の秘湯泊</span>
+          <span class="tag">関東から近い</span>
+          <span class="tag">1泊2日</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="plan plan-c">
+      <div class="plan-header">
+        <span class="plan-label">PLAN C</span>
+        <span class="plan-sub">日帰り</span>
+      </div>
+      <div class="plan-body">
+        <div class="plan-title-row">
+          <span class="plan-icon">🌿</span>
+          <div>
+            <div class="plan-name">棒ノ折山</div>
+            <div class="plan-meta">埼玉・東京　969m</div>
+          </div>
+        </div>
+        <div class="plan-desc">
+          白谷沢の沢歩きが爽快！都心から気軽に行ける日帰り登山🏞️
+        </div>
+        <div class="tags">
+          <span class="tag">日帰りOK</span>
+          <span class="tag">都心から近い</span>
+          <span class="tag">沢歩き</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="cta" href="https://forms.gle/P6J74QLjbf7tvNjT8" target="_blank">
+    <div class="cta-title">👇 いつ行ける？教えて！</div>
+    <div class="cta-sub">8/8〜11 の都合いい日をフォームで教えてね</div>
+  </a>
+</div>
+
+</body>
+</html>
